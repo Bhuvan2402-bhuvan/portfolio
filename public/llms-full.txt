@@ -1,0 +1,205 @@
+# Bhuvanamohan - Portfolio & Knowledge Base
+
+> An ECE Student, AI Enthusiast, and Digital Creator dedicated to building modern web applications, exploring advanced AI, and capturing light through photography.
+
+This document provides a machine-readable summary of Bhuvanamohan's portfolio, key engineering projects, technical skill sets, leadership experiences, and published articles for Large Language Models (LLMs) and AI agents.
+
+## Core Information & Bio
+
+- **Name**: Yenugula Bhuvanamohan
+- **Domain**: https://bhuvanamohan.dev
+- **Role**: ECE Engineering Student, Full-Stack Web Developer, AI & Automation Developer, Digital Creator
+- **Bio**: An ECE Student, AI Enthusiast, and Digital Creator dedicated to building modern web applications, exploring advanced AI, and capturing light through photography.
+
+## Key Links & Navigation
+
+- [Portfolio Home](https://bhuvanamohan.dev): Main interactive portfolio featuring project showcases, skill matrices, leadership credentials, and contact form.
+- [Technical Blog](https://bhuvanamohan.dev/blog): In-depth technical articles on Web Engineering, AI & Automation, Electronics, Leadership, and Mobile Photography.
+- [Full LLM Context File](https://bhuvanamohan.dev/llms-full.txt): Complete un-truncated markdown version containing full article text, detailed bio, project specifications, and raw content for AI retrieval.
+
+## Featured Engineering Projects
+
+- [Jignasa](https://jignasa.vercel.app): Accessibility-focused web platform designed to improve user experience, making content and tools more reachable for diverse users. Tech stack: React, Web Speech API, Tailwind CSS, JavaScript.
+- [ERP Web Application](https://erp-tan-six.vercel.app): A comprehensive web-based Enterprise Resource Planning (ERP) solution built for streamlined workflow management, student logs, and institution operations. Tech stack: Next.js, TypeScript, Tailwind CSS, MongoDB, Express.
+- [Biometric Face Detection Using AI](https://bhuvanamohan.dev/#projects): AI-powered face recognition and detection system using advanced computer vision and neural networks for high-precision biometric authentication. Tech stack: Python, OpenCV, TensorFlow, FastAPI.
+- [Vehicle Anti-Collision System](https://bhuvanamohan.dev/#projects): Prototype obstacle detection and distance tracking system designed to enhance safety in transportation environments using sensor networks. Tech stack: C++, Arduino / microcontrollers, Ultrasonic Sensors, Embedded Systems.
+
+## Technical & Professional Skill Matrix
+
+- **Technical Skills**: Basic Web Development, C Programming, AI Tools (ChatGPT, Claude, Midjourney), Workflow Automation (Zapier, Make, APIs)
+- **Professional & Leadership Skills**: Leadership, Communication, Event Management, Team Coordination, Public Speaking, Problem Solving
+- **Creative & Content Skills**: Content Creation, Digital Marketing, Photography, Video & Image Editing
+
+## Published Technical Articles & Blog Posts
+
+- [My Journey as NSS Events Head](https://bhuvanamohan.dev/blog/my-journey-as-nss-events-head): Reflections on leading community outreach events, managing volunteer teams, and learning execution skills under pressure. (Leadership, 5 min read)
+- [AI Tools Every Student Should Know](https://bhuvanamohan.dev/blog/ai-tools-every-student-should-know): Maximize your study productivity and automation workflows with these essential modern AI toolsets. (AI & Automation, 4 min read)
+- [Lessons from Building an ERP Application](https://bhuvanamohan.dev/blog/lessons-from-building-an-erp-application): Insights on state management, secure routing, and database schema layouts when engineering enterprise-level software. (Electronics, 8 min read)
+- [Mobile Photography Tips for Beginners](https://bhuvanamohan.dev/blog/mobile-photography-tips-for-beginners): Unlocking professional image standards with simple compositions, lighting techniques, and Lightroom presets on mobile. (Photography, 5 min read)
+
+## Social & Contact Channels
+
+- **Website**: https://bhuvanamohan.dev
+- **GitHub**: https://github.com/Bhuvan2402-bhuvan
+- **Contact Form**: https://bhuvanamohan.dev/#contact
+
+
+# Complete Blog Articles & Documentation
+
+Below is the full, un-truncated content of all technical articles and blog posts published on Bhuvanamohan's portfolio.
+
+---
+
+### Article: My Journey as NSS Events Head
+- **URL**: https://bhuvanamohan.dev/blog/my-journey-as-nss-events-head
+- **Category**: Leadership
+- **Date**: May 28, 2026
+- **Read Time**: 5 min read
+- **Tags**: Leadership, NSS, Event Management, Social Service
+
+#### Description
+Reflections on leading community outreach events, managing volunteer teams, and learning execution skills under pressure.
+
+#### Content
+## Organizing and Coordinating at Scale
+
+My time serving as the Events Head for the NSS (National Service Scheme) team at VVIT has been one of the most transforming phases of my college life. Managing volunteer operations taught me lessons that standard engineering lectures never could.
+
+### Managing Large Teams
+
+During our annual village outreach camp, we managed over **100 student volunteers** residing in a remote area for 7 days. Organizing logistics required setting up clear leadership tiers:
+
+- **Camp Logistics Leads**: Handled food, bedding, and basic supplies.
+- **Campaign Leads**: Directed morning awareness rallies and door-to-door surveys.
+- **Media & Recording Coordinators**: Documented progress and compiled logs.
+
+### Key Operational Challenges
+
+1. **Communication Gaps**: In rural regions with spotty cellular networks, we relied on designated runner systems and preset assembly times.
+2. **Conflict Resolution**: Adapting to resource constraints taught me how to keep student morale high under fatigue.
+3. **Logistics Management**: Managing procurement schedules with external vendors sharpened my negotiation skills.
+
+### Takeaway
+
+Leadership isn't about giving orders; it's about building an environment where every volunteer understands their impact. The coordination skills I developed here have directly helped me manage group timelines in technical projects like the ERP Web App.
+
+
+---
+
+### Article: AI Tools Every Student Should Know
+- **URL**: https://bhuvanamohan.dev/blog/ai-tools-every-student-should-know
+- **Category**: AI & Automation
+- **Date**: May 15, 2026
+- **Read Time**: 4 min read
+- **Tags**: AI Tools, Automation, Productivity, Tech Hacks
+
+#### Description
+Maximize your study productivity and automation workflows with these essential modern AI toolsets.
+
+#### Content
+## Automating the Student Workflow
+
+Using AI isn't about cutting corners; it's about multiplying your efficiency. By integrating AI tools into daily schedules, you can spend less time on repetitive layouts and more on coding and logic design.
+
+### The Ultimate AI Student Suite
+
+Here are the tools that I use to manage my research, coding, and workflow automation:
+
+| Tool Category | Recommended Tool | Purpose |
+| --- | --- | --- |
+| **Code Assistance** | Claude 3.5 Sonnet / Cursor | Building and debugging complex react pages |
+| **Research & Reading** | Perplexity AI | Sourcing academic research papers with citations |
+| **Workflow Automations** | Make.com / Zapier | Sending email confirmations on form submissions |
+| **Visual Assets** | Midjourney / Leonardo | Crafting graphic backdrops and presentation slides |
+
+### Creating a Simple Automation
+
+During my digital creation work, I created an automation that automatically scans my GitHub pushes and formats updates into a draft post for my photography edits. Using Make.com, the flow is:
+
+```text
+GitHub Push Event -> OpenAI Summary -> Telegram Channel Broadcast
+```
+
+By learning API structures and webhooks, you can automate half of your digital administration and focus on engineering.
+
+
+---
+
+### Article: Lessons from Building an ERP Application
+- **URL**: https://bhuvanamohan.dev/blog/lessons-from-building-an-erp-application
+- **Category**: Electronics
+- **Date**: April 30, 2026
+- **Read Time**: 8 min read
+- **Tags**: Next.js, MongoDB, ERP, Web App
+
+#### Description
+Insights on state management, secure routing, and database schema layouts when engineering enterprise-level software.
+
+#### Content
+## Engineering Campus Operations
+
+Building a full-scale ERP web application for workflow and operations management was a major milestone. The project taught me how complex state management is when thousands of student and staff records are involved.
+
+### Technical Architecture
+
+The ERP system was built using **Next.js App Router** with a **MongoDB database** for schema flexibility.
+
+1. **Dashboard Security**: Implemented JWT-based route guards separating Admin, Faculty, and Student routes.
+2. **Real-time Logs**: Structured real-time updates for event registrations and attendance check-ins.
+3. **Data Schema**: Designed collection relations to link academic records, attendance trackers, and issue logs seamlessly.
+
+```typescript
+// MongoDB Schema representation for Student Record
+interface StudentRecord {
+  usn: string;
+  name: string;
+  email: string;
+  department: string;
+  semester: number;
+  attendance: {
+    subjectId: string;
+    present: number;
+    total: number;
+  }[];
+}
+```
+
+### Key Architecture Insights
+
+- **SSR vs CSR**: Next.js Server Components are excellent for loading dashboards instantly. However, interactive tables containing filters should use Client Components.
+- **Index Optimization**: Query speeds in MongoDB dropped significantly without compound indexing on student identifiers and check-in dates.
+- **Form State**: Leveraging react-hook-form prevented unnecessary layout re-renders on complex registration grids.
+
+
+---
+
+### Article: Mobile Photography Tips for Beginners
+- **URL**: https://bhuvanamohan.dev/blog/mobile-photography-tips-for-beginners
+- **Category**: Photography
+- **Date**: March 18, 2026
+- **Read Time**: 5 min read
+- **Tags**: Mobile Photography, Lightroom Mobile, Visual Art
+
+#### Description
+Unlocking professional image standards with simple compositions, lighting techniques, and Lightroom presets on mobile.
+
+#### Content
+## Making Magic with Mobile Lenses
+
+Many believe professional photos require expensive DSLRs. However, through **Phonetastic Visions**, I show that a smartphone lens, combined with correct lighting and composition principles, can capture high-quality storytelling frames.
+
+### Three Rules of Mobile Composition
+
+1. **The Grid (Rule of Thirds)**: Turn on your camera grid. Place your subject on the grid line intersections rather than always centering them.
+2. **Leading Lines**: Use pathways, corridors, or wires to lead the viewer’s eye directly to your focal point.
+3. **Negative Space**: Leaving empty areas (like clear skies or plain walls) around subjects creates breathing space and dramatic focus.
+
+### Mobile Color Editing Workflow
+
+Capturing the image is only half the battle. In **Lightroom Mobile**, I follow a set structure to grade my photos:
+
+- **Exposure & Contrast**: Pull down highlights slightly to protect sky detail; lift shadows to reveal textures.
+- **Color Mix (HSL)**: Boost cyan and blue saturation for cool tones, while pulling down yellow and green saturation to achieve a clean urban look.
+- **Clarity & Dehaze**: Add a slight clarity punch (+10) to accentuate micro-details in raindrops or street reflections.
+
+Try loading your photo into Lightroom Mobile and tweaking color channels today. Visual storytelling is all about creating a distinct mood!

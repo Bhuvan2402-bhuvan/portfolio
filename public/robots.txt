@@ -1,0 +1,39 @@
+# robots.txt for https://bhuvanamohan.dev
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+
+# Search Engine Crawlers
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Slurp
+User-agent: DuckDuckBot
+User-agent: Baiduspider
+User-agent: YandexBot
+User-agent: Applebot
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+
+# AI and LLM Web Crawlers
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: Diffbot
+User-agent: FacebookExternalHit
+User-agent: Cohere-ai
+User-agent: Omgilibot
+User-agent: Anthropic-ai
+Allow: /
+Disallow: /admin
+Disallow: /api/admin
+
+Host: https://bhuvanamohan.dev
+Sitemap: https://bhuvanamohan.dev/sitemap.xml

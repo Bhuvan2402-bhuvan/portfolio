@@ -1,0 +1,44 @@
+# Bhuvanamohan - Portfolio & Knowledge Base
+
+> An ECE Student, AI Enthusiast, and Digital Creator dedicated to building modern web applications, exploring advanced AI, and capturing light through photography.
+
+This document provides a machine-readable summary of Bhuvanamohan's portfolio, key engineering projects, technical skill sets, leadership experiences, and published articles for Large Language Models (LLMs) and AI agents.
+
+## Core Information & Bio
+
+- **Name**: Yenugula Bhuvanamohan
+- **Domain**: https://bhuvanamohan.dev
+- **Role**: ECE Engineering Student, Full-Stack Web Developer, AI & Automation Developer, Digital Creator
+- **Bio**: An ECE Student, AI Enthusiast, and Digital Creator dedicated to building modern web applications, exploring advanced AI, and capturing light through photography.
+
+## Key Links & Navigation
+
+- [Portfolio Home](https://bhuvanamohan.dev): Main interactive portfolio featuring project showcases, skill matrices, leadership credentials, and contact form.
+- [Technical Blog](https://bhuvanamohan.dev/blog): In-depth technical articles on Web Engineering, AI & Automation, Electronics, Leadership, and Mobile Photography.
+- [Full LLM Context File](https://bhuvanamohan.dev/llms-full.txt): Complete un-truncated markdown version containing full article text, detailed bio, project specifications, and raw content for AI retrieval.
+
+## Featured Engineering Projects
+
+- [Jignasa](https://jignasa.vercel.app): Accessibility-focused web platform designed to improve user experience, making content and tools more reachable for diverse users. Tech stack: React, Web Speech API, Tailwind CSS, JavaScript.
+- [ERP Web Application](https://erp-tan-six.vercel.app): A comprehensive web-based Enterprise Resource Planning (ERP) solution built for streamlined workflow management, student logs, and institution operations. Tech stack: Next.js, TypeScript, Tailwind CSS, MongoDB, Express.
+- [Biometric Face Detection Using AI](https://bhuvanamohan.dev/#projects): AI-powered face recognition and detection system using advanced computer vision and neural networks for high-precision biometric authentication. Tech stack: Python, OpenCV, TensorFlow, FastAPI.
+- [Vehicle Anti-Collision System](https://bhuvanamohan.dev/#projects): Prototype obstacle detection and distance tracking system designed to enhance safety in transportation environments using sensor networks. Tech stack: C++, Arduino / microcontrollers, Ultrasonic Sensors, Embedded Systems.
+
+## Technical & Professional Skill Matrix
+
+- **Technical Skills**: Basic Web Development, C Programming, AI Tools (ChatGPT, Claude, Midjourney), Workflow Automation (Zapier, Make, APIs)
+- **Professional & Leadership Skills**: Leadership, Communication, Event Management, Team Coordination, Public Speaking, Problem Solving
+- **Creative & Content Skills**: Content Creation, Digital Marketing, Photography, Video & Image Editing
+
+## Published Technical Articles & Blog Posts
+
+- [My Journey as NSS Events Head](https://bhuvanamohan.dev/blog/my-journey-as-nss-events-head): Reflections on leading community outreach events, managing volunteer teams, and learning execution skills under pressure. (Leadership, 5 min read)
+- [AI Tools Every Student Should Know](https://bhuvanamohan.dev/blog/ai-tools-every-student-should-know): Maximize your study productivity and automation workflows with these essential modern AI toolsets. (AI & Automation, 4 min read)
+- [Lessons from Building an ERP Application](https://bhuvanamohan.dev/blog/lessons-from-building-an-erp-application): Insights on state management, secure routing, and database schema layouts when engineering enterprise-level software. (Electronics, 8 min read)
+- [Mobile Photography Tips for Beginners](https://bhuvanamohan.dev/blog/mobile-photography-tips-for-beginners): Unlocking professional image standards with simple compositions, lighting techniques, and Lightroom presets on mobile. (Photography, 5 min read)
+
+## Social & Contact Channels
+
+- **Website**: https://bhuvanamohan.dev
+- **GitHub**: https://github.com/Bhuvan2402-bhuvan
+- **Contact Form**: https://bhuvanamohan.dev/#contact
